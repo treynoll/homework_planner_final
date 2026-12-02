@@ -100,7 +100,7 @@ def bold_text(text: str) -> Span:
 def banner(title: str, subtitle: str) -> Div:
     """Create the navy banner at the top of every page."""
     return Div(
-        Header(title),
+        Header(title, style_color="white"),
         Span(subtitle),
         style_background_color=NAVY,
         style_color="white",
@@ -110,17 +110,24 @@ def banner(title: str, subtitle: str) -> Div:
         style_margin_bottom="12px"
     )
 
+def add_navigation(content: list, show_home: bool = True) -> list:
+    """Add navigation buttons to the page."""
+    buttons = []
 
-def add_navigation(content: list) -> list:
-    """Add the website navigation buttons to a page."""
-    content.append(Div(
-        Button("🏠 Home", "home_page"),
+    if show_home:
+        buttons.append(Button("🏠 Home", "home_page"))
+
+    buttons.extend([
         Button("➕ Add Assignment", "add_assignment"),
         Button("📚 All Assignments", "all_assignments"),
         Button("✅ Completed", "completed_assignments"),
         Button("⚠️ Overdue", "overdue_assignments"),
         Button("🎒 Courses", "courses_page"),
-        Button("📈 Progress", "progress_page"),
+        Button("📈 Progress", "progress_page")
+    ])
+
+    content.append(Div(
+        *buttons,
         style_background_color="#e6edf7",
         style_padding="8px",
         style_border_radius="12px",
@@ -268,7 +275,7 @@ def home_page(state: State) -> Page:
                "Welcome, " + state.student_name + "! Keep track of your "
                "assignments, courses, and due dates.")
     ]
-    add_navigation(content)
+    add_navigation(content, False)
 
     content.append(Div(
         stat_card("Total", str(total), NAVY),
