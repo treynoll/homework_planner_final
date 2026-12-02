@@ -4,7 +4,7 @@
 https://treynoll.github.io/homework_planner_final/
 
 ## Video Demonstration 
-https://drive.google.com/file/d/1Dzo2SeeQjCycm3hyf3qcgU2lcHF1kVjv/view?usp=sharing
+https://drive.google.com/file/d/1BZp65xhUFRhpWjZobxtFM7Ry6dWGQrar/view?usp=sharing
 
 ## Project Description
 This program was designed to help student organize their assignments and keep
