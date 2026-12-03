@@ -3,6 +3,15 @@ from datetime import date
 from drafter import *
 from bakery import assert_equal
 
+set_website_title("Homework Planner")
+set_site_information(
+    author="Trey Noll",
+    description="Organize all your school work all in one site.",
+    sources="",
+    planning=["Copy of CS1 Final Project 0_ Pick a Problem.docx", "Copy of CS1 Final Project 1_ Design.docx"],
+    links=["https://treynoll.github.io/homework_planner_final/", "https://github.com/treynoll/homework_planner_final"]
+)
+hide_debug_information()
 # ---------------------------------------------------------------------------
 # Theme: a "school notebook" look - navy, pencil yellow, and chalkboard green
 # on a cream, paper-like background.
