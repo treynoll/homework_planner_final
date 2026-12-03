@@ -12,6 +12,7 @@ set_site_information(
     links=["https://treynoll.github.io/homework_planner_final/", "https://github.com/treynoll/homework_planner_final"]
 )
 hide_debug_information()
+set_wesbite_framed(False)
 # ---------------------------------------------------------------------------
 # Theme: a "school notebook" look - navy, pencil yellow, and chalkboard green
 # on a cream, paper-like background.
